@@ -1,0 +1,27 @@
+/* グローバルスタイル定義ファイル */
+
+@import "tailwindcss";
+
+:root {
+  font-family: Noto Sans JP, Hiragino Sans, Yu Gothic, Meiryo, system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+
+  /* color */
+  --color-white: #ffffff;
+  --color-black: #2d2d32;
+  --color-red: #f23030;
+  --color-blue: #0ca4f8;
+  --color-yellow: #e0a610;
+  --color-pale-yellow: #f8f4e7;
+  --color-gray: #6b6b6f;
+  --color-light-gray: #dcdcdc;
+  --color-pale-gray: #fafbfb;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
